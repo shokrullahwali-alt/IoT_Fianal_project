@@ -1,0 +1,8 @@
+Temperature
+Humidity
+Light
+CO2
+HumidityRatio
+hour
+minute
+weekday

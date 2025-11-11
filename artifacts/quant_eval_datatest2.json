@@ -1,0 +1,1 @@
+{"n_samples": 9752, "chosen_threshold": 0.455, "confusion_matrix": [[7509, 194], [619, 1430]], "roc_auc": 0.8867926949037177}
